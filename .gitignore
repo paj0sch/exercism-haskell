@@ -1,0 +1,7 @@
+flake.lock
+.envrc
+.direnv
+**/.stack-work/
+**/stack.yaml.lock
+**/HELP.md
+**/HINTS.md
